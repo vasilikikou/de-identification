@@ -23,6 +23,12 @@ ui = [
   "streamlit>=1.36.0",
   "gdown>=5.2.0",
 ]
+review = [
+  # The review tool's small web service.
+  "fastapi>=0.110.0",
+  "uvicorn[standard]>=0.29.0",
+  "python-multipart>=0.0.9",
+]
 
 [project.scripts]
 greek-med-anonymizer = "greek_med_anonymizer.cli:main"
