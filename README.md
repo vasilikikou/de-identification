@@ -27,13 +27,7 @@ launcher says what to install.
 
 ### 1. Get the files
 
-Clone the repository:
-
-```bash
-git clone https://github.com/delta-icu/de-identification.git
-```
-
-or download the `.zip` from GitHub and extract it.
+You can `git clone` the repository or download the `.zip` from GitHub and extract it.
 
 **On a Mac, prefer the clone.** macOS marks anything downloaded through a
 browser as untrusted and blocks the launcher the first time it is opened. Files
